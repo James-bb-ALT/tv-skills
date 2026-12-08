@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hacks de TVs — LG, Samsung e TCL"
+  short_description: "Replicar hacks de TVs com versões e evidências"
+  default_prompt: "Use $tv-hacks-replication para identificar a rota testada da minha TV e reproduzir o procedimento com validação e rollback."

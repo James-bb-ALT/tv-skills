@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-23",
+  "root": "C:\\Users\\Jaime\\Projects",
+  "sources": [
+    {
+      "path": "slopbro/README.md",
+      "bytes": 6618,
+      "sha256": "2a2654f19a093a9790512d1310f499c7b7304ecba8eced0c5662c0536e4ad68a"
+    },
+    {
+      "path": "slopbro/slopbro.py",
+      "bytes": 39833,
+      "sha256": "3ddfe1b031acfa304637340d68c627cae6027c229b1cd130389858d43b0360cd"
+    },
+    {
+      "path": "slopbro/wwwroot/index.html",
+      "bytes": 15051,
+      "sha256": "0430d93c45885de73ba5f3e2f32b1e4ef9e713234de818162f0cb8ac20a1ff36"
+    },
+    {
+      "path": "slopbro/wwwroot/main.js",
+      "bytes": 1049,
+      "sha256": "3a6830ac858bb71f0bd0b9f45514ff1fd85d707170f59941e6771d454102f791"
+    },
+    {
+      "path": "slopbro/wwwroot/autoroot.sh",
+      "bytes": 12555,
+      "sha256": "16bedff5ee8f8c754e6e302e3251dfc904f6aa7ca71c0b0483f7e5fc6bbb3611"
+    },
+    {
+      "path": "LG-Glasshouse-20261118/RELATORIO.md",
+      "bytes": 11945,
+      "sha256": "a39aaf57613ebb85a7eb7bd53cde713ca9989009def218bce3590d350ef57005"
+    },
+    {
+      "path": "LG-CleanYourTV-20261121/RELATORIO.txt",
+      "bytes": 5556,
+      "sha256": "086336cb5b81893a622a50a8df6f62ebbad2e0c47c63f2c8463acd2d9d4f5e75"
+    },
+    {
+      "path": "LG-CleanYourTV-20261121/STREAMING-ALEXA.txt",
+      "bytes": 3153,
+      "sha256": "97cfe60fb761ed5c8c2e2116bf53c24845ffef7c557cfd1696bdd3e53445905a"
+    },
+    {
+      "path": "LG-CleanYourTV-20261121/DEVMODE-VOICE-REMOVAL.txt",
+      "bytes": 1942,
+      "sha256": "ba67e2bbe2fe54307fd116892582a9d681397c61dba3f0cc4f38d8ce9f391566"
+    },
+    {
+      "path": "Samsung-TU7000-research/RESULTADO.md",
+      "bytes": 10093,
+      "sha256": "aa919e1b7874f26d5078497c1f294a6da50d340c4b71104031895dcc2478de4a"
+    },
+    {
+      "path": "Samsung-TU7000-research/chris-ritsen-samsung-tv-root-3b97edf/src/samsung_tv_root/sdb.py",
+      "bytes": 15241,
+      "sha256": "77c89d9a9f38566dfb2c5ef6a9fd371e54b9e3ca52a0feb3c05fd7cdd60ab153"
+    },
+    {
+      "path": "Samsung-TU7000-research/ads_config.py",
+      "bytes": 1269,
+      "sha256": "5aa0a8d8692b7754d12b3f82d395e7c35891c89461c0fe9536b8ab586e3b13c3"
+    },
+    {
+      "path": "tv-vibehack-main/README-PROJECTIVY.md",
+      "bytes": 4761,
+      "sha256": "addc7df34d6c59f0691bf8b4a1b846c9cc548688eaf16cf474e5cd44a09c539f"
+    },
+    {
+      "path": "tv-vibehack-main/README-TCL-P755.md",
+      "bytes": 8835,
+      "sha256": "a6a0b39fd155fa2001235e7de4e5a5708359f76291062988606b2bb70d421e98"
+    },
+    {
+      "path": "TCL_Codex_Kit_Completo/docs/DIAGNOSTICO_TCL.md",
+      "bytes": 6484,
+      "sha256": "46544c21cc2ff27f4bd3b110c77b3c1ff7f84eca4edaee74a813b637e6f7b4e9"
+    }
+  ]
+}
